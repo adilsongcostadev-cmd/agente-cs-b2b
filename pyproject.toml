@@ -1,0 +1,29 @@
+[project]
+name = "agente-cs-b2b"
+version = "1.0.0"
+description = "Agente de IA (LangChain + LangGraph + FastAPI) para consulta de assinaturas e inclusão de créditos de API no SaaS B2B"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "langchain>=1.0.0",
+    "langchain-core>=1.0.0",
+    "langchain-groq>=1.0.0",
+    "langgraph>=1.0.0",
+    "httpx>=0.27.2",
+    "pydantic>=2.9.0",
+    "python-dotenv>=1.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
